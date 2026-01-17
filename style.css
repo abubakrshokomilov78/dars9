@@ -1,0 +1,70 @@
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+  color: white;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+
+.p1{
+    background-color: aqua;text-align: center;
+}
+
+.p2{
+    background-color: yellow;;
+    color: black;
+}
+
+.p3{
+    background-color: white;;
+    width: 20px;
+    color: black;text-align: center;
+}
+.p4{
+    background-color: yellow;
+    width: 20px;
+}
+.p5{
+    background-color: red;
+    width: 150px;
+}
+.p6{
+    background-color: red;
+    width: 150px;
+}
+
+.p7{
+    background-color: green;
+    width: 150px;
+}
+.p8{
+    background-color: red;
+    width: 150px;
+}
+.p9{
+    background-color: red;
+}
+.p10{
+    background-color: green;
+}
+
+.p11{
+    background-color: red;
+}
+
+.p12{
+    background-color: red;
+}
+
+.p13{
+    background-color: green;
+}
